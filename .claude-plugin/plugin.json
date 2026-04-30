@@ -1,0 +1,19 @@
+{
+  "name": "wp-woo-gutenberg-blocks",
+  "version": "0.1.0",
+  "description": "Comprehensive toolkit for building Gutenberg blocks for WordPress and WooCommerce. Covers block.json, dynamic blocks, the Interactivity API, Block Bindings, theme.json, editor extensions, build tooling, plus the full WooCommerce Cart/Checkout extensibility surface (payment methods, shipping, additional fields, Store API, filters, slot fills, Product Collection).",
+  "author": {
+    "name": "Jose Conti"
+  },
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "wordpress",
+    "gutenberg",
+    "woocommerce",
+    "blocks",
+    "block-editor",
+    "checkout",
+    "store-api",
+    "interactivity-api"
+  ]
+}

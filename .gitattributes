@@ -1,0 +1,58 @@
+# Auto-detect text files and normalize line endings to LF on checkin.
+* text=auto eol=lf
+
+# Explicit text files
+*.md       text eol=lf
+*.json     text eol=lf
+*.sh       text eol=lf
+*.php      text eol=lf
+*.js       text eol=lf
+*.css      text eol=lf
+*.html     text eol=lf
+*.yml      text eol=lf
+*.yaml     text eol=lf
+
+# Binary files (no diff, no line-ending conversion)
+*.png      binary
+*.jpg      binary
+*.jpeg     binary
+*.gif      binary
+*.ico      binary
+*.zip      binary
+*.gz       binary
+*.tar      binary
+*.plugin   binary
+
+# Scripts must keep LF and stay executable
+*.sh       text eol=lf
+
+# ---------------------------------------------------------------
+# export-ignore: files excluded from `git archive` (and therefore
+# from the .plugin / release tarball produced from this repo).
+# Keeps developer-only / repo-only files out of the final package.
+# README.md / LICENSE / CHANGELOG.md are intentionally NOT ignored —
+# they are user-facing documentation and should ship with the plugin.
+# ---------------------------------------------------------------
+.gitignore         export-ignore
+.gitattributes     export-ignore
+.github/           export-ignore
+.editorconfig      export-ignore
+.vscode/           export-ignore
+.idea/             export-ignore
+.husky/            export-ignore
+docs/              export-ignore
+tests/             export-ignore
+.tests/            export-ignore
+phpunit.xml        export-ignore
+phpunit.xml.dist   export-ignore
+phpcs.xml          export-ignore
+phpcs.xml.dist     export-ignore
+.phpcs.xml.dist    export-ignore
+package.json       export-ignore
+package-lock.json  export-ignore
+yarn.lock          export-ignore
+pnpm-lock.yaml     export-ignore
+composer.json      export-ignore
+composer.lock      export-ignore
+node_modules/      export-ignore
+CONTRIBUTING.md    export-ignore
